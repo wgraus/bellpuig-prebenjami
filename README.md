@@ -1,6 +1,6 @@
 # Bellpuig Prebenjamí
 
-App Android de consulta de l'Escola Futbol Bellpuig, Prebenjamí S7 Grup 16 (FCF 2026-2027): calendari, resultats i classificació per jornada (1-30), amb el Bellpuig ressaltat. Les dades es llegeixen en directe de fcf.cat; cada secció enllaça amb la pàgina oficial de la Federació Catalana de Futbol.
+App Android de consulta de l'Escola Futbol Bellpuig, Prebenjamí S7 Grup 16 (FCF 2026-2027), amb el mateix aspecte que la web «Calendari Bellpuig»: una sola pantalla amb scroll, verd pitch i daurat, capçalera amb l'escut, controls de jornada, targeta destacada del Bellpuig, partits per dia i classificació amb commutador J10/J11. Dades de la FCF consultades el 24/12/2026 i incrustades a `Data.java` (calendari J1-J30, resultats J1-J11, classificació després de J10 i J11), perquè la pàgina de la FCF carrega les taules amb JavaScript; el peu enllaça amb les pàgines oficials de fcf.cat.
 
 ## Compilar
 

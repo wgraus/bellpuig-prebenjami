@@ -8,7 +8,7 @@ BT="$SDK/build-tools/34.0.0"; ANDROID_JAR="$SDK/platforms/android-34/android.jar
 if [ ! -f res/drawable/ic_launcher.png ] || [ ! -f res/drawable/logo.png ]; then python3 make_icons.py; fi
 OUT="$PWD/build"; mkdir -p "$OUT/classes" "$OUT/dex" "$OUT/res" "$OUT/gen"
 "$BT/aapt2" compile --dir res -o "$OUT/res/res.zip"
-"$BT/aapt2" link -o "$OUT/app-unsigned.apk" -I "$ANDROID_JAR" --manifest AndroidManifest.xml "$OUT/res/res.zip" --java "$OUT/gen" --min-sdk-version 26 --target-sdk-version 34 --version-code 1 --version-name 1.0
+"$BT/aapt2" link -o "$OUT/app-unsigned.apk" -I "$ANDROID_JAR" --manifest AndroidManifest.xml "$OUT/res/res.zip" --java "$OUT/gen" --min-sdk-version 26 --target-sdk-version 34 --version-code 2 --version-name 1.1
 find src "$OUT/gen" -name '*.java' > "$OUT/sources.txt"
 javac --release 11 -encoding UTF-8 -cp "$ANDROID_JAR" -d "$OUT/classes" @ "$OUT/sources.txt" 2>/dev/null || javac --release 11 -encoding UTF-8 -cp "$ANDROID_JAR" -d "$OUT/classes" @"$OUT/sources.txt"
 "$BT/d8" --min-api 26 --lib "$ANDROID_JAR" --output "$OUT/dex" $(find "$OUT/classes" -name '*.class')
